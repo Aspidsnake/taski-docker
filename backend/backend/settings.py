@@ -1,3 +1,5 @@
+"""Settings for the tasks app."""
+
 import os
 from pathlib import Path
 

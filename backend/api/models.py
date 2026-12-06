@@ -1,7 +1,11 @@
+"""Model configuration for the tasks app."""
+
 from django.db import models
 
 
 class Task(models.Model):
+    """Model configuration for the tasks models."""
+
     title = models.CharField(verbose_name='Заголовок', max_length=120)
     description = models.TextField()
     completed = models.BooleanField(default=False)
