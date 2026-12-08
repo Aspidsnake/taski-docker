@@ -21,7 +21,7 @@ services:
   frontend:
     image: aspidsnake13/taski_frontend  # Качаем с Docker Hub
     env_file: .env
-    restart: always
+    restart: no
     command: cp -r /app/build/. /frontend_static/
     volumes:
       - static_volume:/frontend_static
